@@ -8,7 +8,8 @@ const TodoApp = () => {
 
   const handleTodo = (todo) =>{
      if(!todo.title || !todo.desc){
-      alert("Please Enter Title and Description")
+      alert("Please Enter Title and Description");
+      return
      }
       setTodos((previous) => {
       return[...previous,{id:Date.now(),todo}]

@@ -4,6 +4,8 @@ import viteLogo from '/vite.svg'
 
 import './App.css'
 import TodoApp from './component/TodoApp'
+import Count from './component/Count'
+import ApiCard from './component/ApiCard'
 
 function App() {
   
@@ -12,7 +14,10 @@ function App() {
   
       <>
       
-      <TodoApp />
+      {/* <TodoApp /> */}
+    <h2 className='text-7xl'>Vite + React</h2>
+      <Count/>
+      <ApiCard />
       </>
   )
 }
